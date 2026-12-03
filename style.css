@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+}
+
+body {
+    background-color: #f0f4f3;
+    padding-top: 10px;
+    font-size: 15px;
+    color: #2d3748;
+}
+h1 {
+    color: white;
+}
+.header p {
+    color: #cbd5e1;
+    margin: 8px 0 28px;
+    font-size: 16px;
+}
+h2 {
+    color: #0f4c5c;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+h3 {
+    color: #0f4c5c;
+    font-size: 16px;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.section {
+    background-color: #ffffff;
+    width: 75%;
+    margin: auto;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    padding: 30px 50px;
+}
+.header div a {
+    background-color: #1b6578;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-left: 7px;
+}
+
+hr {
+    border: 1px solid #e2e8f0;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.section .img-about {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+
+.section a {
+    background-color: #1b6578;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.td-about {
+    padding-left: 20px;
+}
+
+.section .p-about {
+    padding-bottom: 10px;
+    font-size: 15px;
+    color: #4a5568;
+}
+
+.section .span-about {
+    color: blue;
+}
+
+.section .table-skils {
+    padding-top: 18px;
+    border-spacing: 15px 0;
+}
+
+.table-skils td {
+    background-color: #f7faf9;
+    padding: 20px 15px;
+    width: 25%;
+    margin-right: 20px;
+    border-radius: 10px;
+
+}
+
+.table-skils td p {
+    padding-top: 4px;
+    font-size: 13.5px;
+    color: #555555;
+}
+
+.div-experience {
+    background-color: #dff4fa;
+    border-left: 3px solid #e36414;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 13px;
+
+}
+
+
+.section .img-expe {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8%;
+    border: 1px solid #d1def0;
+}
+
+.company-name {
+    color: #e36414;
+    margin: 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.exp-date {
+    color: #888888;
+    font-size: 12.5px;
+}
+
+.exp-td-img {
+    padding-right: 20px;
+    vertical-align: top;
+}
+
+.p-exp {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #4a5568;
+}
+
+.contact-btn {
+    background-color: #1b6578;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    margin-left: 5px;
+    font-size: 14px;
+    border-radius: 6px;
+}
+.bg-color{
+   background-color: #0f4c5c;
+}
+.color-font{
+    color: white;
+}
+.fotter span{
+    color: #f4a261;
+}
+.fotter{
+    text-align: center;
+}
